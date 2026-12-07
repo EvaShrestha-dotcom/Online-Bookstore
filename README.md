@@ -62,6 +62,11 @@ This project is an online bookstore developed using Java that allows users to ad
 
 ## Dataset
 
+The original dataset was obtained from Kaggle's
+[Book Recommendation Dataset](https://www.kaggle.com/datasets/arashnic/book-recommendation-dataset).
+
+**Dataset License:** CC0: Public Domain
+
 The original dataset is stored in `data/Books.csv`.
 
 The original dataset was modified by removing unnecessary image URLs and adding randomly generated price, quantity, and category fields.
