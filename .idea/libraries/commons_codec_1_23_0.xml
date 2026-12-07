@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="commons-codec-1.23.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../Hw/commons-codec-1.23.0/commons-codec-1.23.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
