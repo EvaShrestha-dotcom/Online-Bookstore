@@ -142,4 +142,4 @@ These results represent individual test runs. Execution times may vary depending
 
 ## Project Report
 
-[View the complete project report](docs/Project_Report.pdf)
+[View the complete project report] [_CSCI377_Project_Report_.pdf](docs/_CSCI377_Project_Report_.pdf)
